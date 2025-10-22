@@ -1,0 +1,42 @@
+C:\Users\משתמש\Desktop\lesson2-c\lesson2\lesson2\bin\Debug\net8.0\lesson2.exe
+C:\Users\משתמש\Desktop\lesson2-c\lesson2\lesson2\bin\Debug\net8.0\lesson2.deps.json
+C:\Users\משתמש\Desktop\lesson2-c\lesson2\lesson2\bin\Debug\net8.0\lesson2.runtimeconfig.json
+C:\Users\משתמש\Desktop\lesson2-c\lesson2\lesson2\bin\Debug\net8.0\lesson2.dll
+C:\Users\משתמש\Desktop\lesson2-c\lesson2\lesson2\bin\Debug\net8.0\lesson2.pdb
+C:\Users\משתמש\Desktop\lesson2-c\lesson2\lesson2\obj\Debug\net8.0\lesson2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\משתמש\Desktop\lesson2-c\lesson2\lesson2\obj\Debug\net8.0\lesson2.AssemblyInfoInputs.cache
+C:\Users\משתמש\Desktop\lesson2-c\lesson2\lesson2\obj\Debug\net8.0\lesson2.AssemblyInfo.cs
+C:\Users\משתמש\Desktop\lesson2-c\lesson2\lesson2\obj\Debug\net8.0\lesson2.csproj.CoreCompileInputs.cache
+C:\Users\משתמש\Desktop\lesson2-c\lesson2\lesson2\obj\Debug\net8.0\lesson2.dll
+C:\Users\משתמש\Desktop\lesson2-c\lesson2\lesson2\obj\Debug\net8.0\refint\lesson2.dll
+C:\Users\משתמש\Desktop\lesson2-c\lesson2\lesson2\obj\Debug\net8.0\lesson2.pdb
+C:\Users\משתמש\Desktop\lesson2-c\lesson2\lesson2\obj\Debug\net8.0\lesson2.genruntimeconfig.cache
+C:\Users\משתמש\Desktop\lesson2-c\lesson2\lesson2\obj\Debug\net8.0\ref\lesson2.dll
+C:\Users\משתמש\Desktop\C#\hw\lesson2\lesson2\bin\Debug\net8.0\lesson2.exe
+C:\Users\משתמש\Desktop\C#\hw\lesson2\lesson2\bin\Debug\net8.0\lesson2.deps.json
+C:\Users\משתמש\Desktop\C#\hw\lesson2\lesson2\bin\Debug\net8.0\lesson2.runtimeconfig.json
+C:\Users\משתמש\Desktop\C#\hw\lesson2\lesson2\bin\Debug\net8.0\lesson2.dll
+C:\Users\משתמש\Desktop\C#\hw\lesson2\lesson2\bin\Debug\net8.0\lesson2.pdb
+C:\Users\משתמש\Desktop\C#\hw\lesson2\lesson2\obj\Debug\net8.0\lesson2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\משתמש\Desktop\C#\hw\lesson2\lesson2\obj\Debug\net8.0\lesson2.AssemblyInfoInputs.cache
+C:\Users\משתמש\Desktop\C#\hw\lesson2\lesson2\obj\Debug\net8.0\lesson2.AssemblyInfo.cs
+C:\Users\משתמש\Desktop\C#\hw\lesson2\lesson2\obj\Debug\net8.0\lesson2.csproj.CoreCompileInputs.cache
+C:\Users\משתמש\Desktop\C#\hw\lesson2\lesson2\obj\Debug\net8.0\lesson2.dll
+C:\Users\משתמש\Desktop\C#\hw\lesson2\lesson2\obj\Debug\net8.0\refint\lesson2.dll
+C:\Users\משתמש\Desktop\C#\hw\lesson2\lesson2\obj\Debug\net8.0\lesson2.pdb
+C:\Users\משתמש\Desktop\C#\hw\lesson2\lesson2\obj\Debug\net8.0\lesson2.genruntimeconfig.cache
+C:\Users\משתמש\Desktop\C#\hw\lesson2\lesson2\obj\Debug\net8.0\ref\lesson2.dll
+C:\Users\e0556\Desktop\אלישבע 0556752663\Downloads\lesson4\lesson2\bin\Debug\net8.0\lesson2.exe
+C:\Users\e0556\Desktop\אלישבע 0556752663\Downloads\lesson4\lesson2\bin\Debug\net8.0\lesson2.deps.json
+C:\Users\e0556\Desktop\אלישבע 0556752663\Downloads\lesson4\lesson2\bin\Debug\net8.0\lesson2.runtimeconfig.json
+C:\Users\e0556\Desktop\אלישבע 0556752663\Downloads\lesson4\lesson2\bin\Debug\net8.0\lesson2.dll
+C:\Users\e0556\Desktop\אלישבע 0556752663\Downloads\lesson4\lesson2\bin\Debug\net8.0\lesson2.pdb
+C:\Users\e0556\Desktop\אלישבע 0556752663\Downloads\lesson4\lesson2\obj\Debug\net8.0\lesson2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\e0556\Desktop\אלישבע 0556752663\Downloads\lesson4\lesson2\obj\Debug\net8.0\lesson2.AssemblyInfoInputs.cache
+C:\Users\e0556\Desktop\אלישבע 0556752663\Downloads\lesson4\lesson2\obj\Debug\net8.0\lesson2.AssemblyInfo.cs
+C:\Users\e0556\Desktop\אלישבע 0556752663\Downloads\lesson4\lesson2\obj\Debug\net8.0\lesson2.csproj.CoreCompileInputs.cache
+C:\Users\e0556\Desktop\אלישבע 0556752663\Downloads\lesson4\lesson2\obj\Debug\net8.0\lesson2.dll
+C:\Users\e0556\Desktop\אלישבע 0556752663\Downloads\lesson4\lesson2\obj\Debug\net8.0\refint\lesson2.dll
+C:\Users\e0556\Desktop\אלישבע 0556752663\Downloads\lesson4\lesson2\obj\Debug\net8.0\lesson2.pdb
+C:\Users\e0556\Desktop\אלישבע 0556752663\Downloads\lesson4\lesson2\obj\Debug\net8.0\lesson2.genruntimeconfig.cache
+C:\Users\e0556\Desktop\אלישבע 0556752663\Downloads\lesson4\lesson2\obj\Debug\net8.0\ref\lesson2.dll
